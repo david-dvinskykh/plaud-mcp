@@ -9,7 +9,8 @@ One static Go binary, stdio transport only.
 ## Install
 
 ```sh
-go install github.com/david-dvinskykh/plaud-mcp@latest
+git clone https://github.com/david-dvinskykh/plaud-mcp
+cd plaud-mcp && go build -o plaud-mcp .
 ```
 
 `ffmpeg` is optional. Plaud imports only mp3, ogg and opus; with ffmpeg installed the server converts wav, m4a, flac, mp4 and other formats by itself.
